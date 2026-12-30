@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install --ignore-scripts && npm rebuild lightningcss @tailwindcss/oxide sharp --foreground-scripts",
+  "buildCommand": "npm run build",
+  "framework": "nextjs",
+  "github": {
+    "silent": true
+  },
+  "env": {
+    "NEXT_PUBLIC_USE_LOCAL_SQLITE": "false",
+    "NEXT_PUBLIC_USE_MOCK": "false",
+    "NEXT_PUBLIC_BRAND": "cafecookswift",
+    "NEXT_PUBLIC_CLOUD_DEPLOY": "true"
+  }
+}
